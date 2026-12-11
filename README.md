@@ -6,7 +6,7 @@ Welcome to my resume repository! I am a Computer Science and Engineering student
 
 ## 📄 My Resume
 
-[**View / Download My Resume (PDF)**](./Yash%20Patel.pdf)
+[**View / Download My Resume (PDF)**](./Yash_Patel.pdf)
 
 ## 🛠️ Technical Skills
 
